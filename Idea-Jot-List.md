@@ -15,7 +15,7 @@ _Just add things here as soon as you think of it, even if it's crazy, or hard, e
   * validation datasets:  this HAPI call should result in exactly the following JSON content: `" { # JSON content here }"`
   * agents.md file describing how to write HAPI python code for data retrieval
   * MCP servers, or custom GPTs 
-
+* while looking at file listing items, we noticed that the HAPI spec never actually states that HAPI times must only ever increase. **So we need to add that to the spec!** 
 
 ### Thoughts about the upcoming PyHC Winter school:
 
