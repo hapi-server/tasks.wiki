@@ -11,6 +11,6 @@ Valid topics / ideas cover these kinds of topcis:
 * outreach ideas
 * pursuit of official designation as a standard
 
-Pop any idea into the jot list, and then as an idea becomes a prioority, we will add it as a ticket.
+Pop any idea into the jot list, and then as an idea becomes a priority, we will add it as a ticket.
 
 Or just add a ticket, and we can prioritize it there.
