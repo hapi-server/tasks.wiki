@@ -1,8 +1,10 @@
-This repo is designed to capture plans and ideas for all aspects of HAPI development and promulgation, and to provide a way where interesting ideas and things to try or pursue can be captured for consideration and prioritization.
+# HAPI Tasks Overview
+
+This repo is designed to capture plans and ideas for all aspects of HAPI development and promulgation, and to provide a way where interesting ideas and things to try or pursue can be captured for consideration and prioritization. The ticketing system captures things we want to work on, and we have a jot list for capturing random ideas for consideration.
 
 [[Jot List for Capturing New Ideas|jot-list]]
 
-Valid topics / ideas cover these kinds of topcis:
+Any general, HAPI-related development can go in the jot list, including:
 
 * coordination of long-term developments on the spec
 * HAPI clients and use cases
