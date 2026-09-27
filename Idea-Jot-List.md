@@ -17,6 +17,16 @@ _Just add things here as soon as you think of it, even if it's crazy, or hard, e
   * MCP servers, or custom GPTs 
 * while looking at file listing items, we noticed that the HAPI spec never actually states that HAPI times must only ever increase. **So we need to add that to the spec!** 
 
+### Work with the ISTP standards group
+
+Make sure there is enough in ISTP to drive a basic HAPI Server so that data providers just need to implement one kind of metadata, ISTP, and then the rest flow from it, i.e., HAPI and then SPSE.
+
+### Side loading of `datasetSchema` objects
+
+We could create a repo of parameter mappings that allow the transformation of a HAPI dataset into something that conforms to a known entity as defined by our `datasetSchema` objects. All the ground mag datasets are close, so they might be low hanging fruit. Availability information woudl also be a possibility, as would event lists. More complex data like energetic particles or plasma wave dat might be harder
+
+We could also write pass-through HAPI servers to handle more complex data types. The EPI-Lo instrument on PSP has very complex particle data, and takes lots of custom code to use.
+
 ### Thoughts about the upcoming PyHC Winter school:
 
 * Python notebooks and tutorials and scripts (and maybe an entire AI-focused workspace) for analyzing the Gannon storm. These could be used at the upcoming PyHC Winter School or just given out in general as evidence of the usefulness of HAPI for multi-source analysis
